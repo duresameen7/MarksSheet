@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarkSheet</title>
+</head>
+<body>
+    <script> 
+        var fullName = prompt ("What is your Full Name?");
+        var rollNo = prompt ("What is your Roll No?");
+        var english = parseInt(prompt("What is your English Marks?"));
+        var maths = parseInt(prompt("What is your Maths Marks?"));
+        var science = parseInt(prompt("What is your Science Marks?"));
+
+        var obtainedMarks = english + maths + science;
+        var totalMarks = 300;
+        var percentage = (obtainedMarks / totalMarks) * 100;
+
+        console.log("FullName: ", fullName);
+        console.log("Roll No: ", rollNo);
+        console.log("English Marks: ", english);
+        console.log("Maths Marks: ", maths);
+        console.log("Science Marks: ", science);
+        console.log("You obtained " + obtainedMarks + " marks out of " + totalMarks + " marks ");
+        console.log("Your percentage is: ", percentage.toFixed(2));
+
+        var grade;
+        if (percentage >= 80) {
+            grade = "A+";
+        } else if (percentage >= 70) {
+            grade = "A";
+        } else if (percentage >= 60) {
+            grade = "B";
+        } else if (percentage >= 50) {
+            grade = "C";
+        } else if (percentage >= 40) {
+            grade = "D";
+        } else {
+            grade = "F";
+        }
+        console.log("Grade:" , grade);
+
+    </script>
+</body>
+</html>
